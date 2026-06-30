@@ -1,0 +1,9 @@
+{
+  "short_name": "AuraClinic",
+  "name": "AuraClinic Appointment Booking",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0f24",
+  "background_color": "#0a0f24"
+}
