@@ -29,6 +29,7 @@ Start both the backend API server and the frontend React application in one comm
 ```bash
 npm run dev
 ```
+- **Deployed App URL**: `https://clinicbooking-webapp.netlify.app/`
 - **Backend API URL**: `http://localhost:5000`
 - **Frontend App URL**: `http://localhost:3000`
 
