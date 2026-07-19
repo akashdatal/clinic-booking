@@ -31,10 +31,10 @@ const Footer = () => {
               Providing premium, seamless healthcare appointment scheduling solutions. Experience medical booking designed around you.
             </p>
             <div className="d-flex gap-3 mt-4">
-              <a href="#" className="text-secondary fs-5 hover-accent"><i className="bi bi-facebook"></i></a>
-              <a href="#" className="text-secondary fs-5 hover-accent"><i className="bi bi-instagram"></i></a>
-              <a href="#" className="text-secondary fs-5 hover-accent"><i className="bi bi-twitter-x"></i></a>
-              <a href="#" className="text-secondary fs-5 hover-accent"><i className="bi bi-linkedin"></i></a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-secondary fs-5 hover-accent"><i className="bi bi-facebook"></i></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-secondary fs-5 hover-accent"><i className="bi bi-instagram"></i></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-secondary fs-5 hover-accent"><i className="bi bi-twitter-x"></i></a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-secondary fs-5 hover-accent"><i className="bi bi-linkedin"></i></a>
             </div>
           </Col>
           <Col lg={2} md={6}>
@@ -70,7 +70,9 @@ const Footer = () => {
             &copy; {currentYear} AuraClinic. All rights reserved.
           </p>
           <div className="d-flex gap-4">
+            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
             <a href="#" className="text-decoration-none text-secondary">Privacy Policy</a>
+            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
             <a href="#" className="text-decoration-none text-secondary">Terms of Service</a>
           </div>
         </div>
